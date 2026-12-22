@@ -1,6 +1,5 @@
 <!--
   Over9rowth — GitHub profile README
-  Add your real website and project URLs when they are publicly available.
 -->
 
 <div align="center">
@@ -19,10 +18,22 @@
 
 <sub>Small questions. Curious experiments. A little more growth every day. 🌱</sub>
 
+<p>
+  <a href="https://over9rowth.com"><strong>🌐 over9rowth.com</strong></a> ·
+  <a href="https://shimo.over9rowth.com">拾墨</a> ·
+  <a href="https://shiguang.over9rowth.com">拾光</a> ·
+  <a href="https://shizhi.over9rowth.com">拾知</a> ·
+  <a href="https://shiqi.over9rowth.com">拾奇</a> ·
+  <a href="https://orbit.over9rowth.com">第九轨道</a> ·
+  <a href="https://about.over9rowth.com">关于我</a>
+</p>
+
 </div>
 
 <p align="center">
-  <img src="./suiren-badge.svg" alt="OVER9ROWTH · 燧人计划" width="420" />
+  <a href="https://shiqi.over9rowth.com/suiren/">
+    <img src="./suiren-badge.svg" alt="OVER9ROWTH · 燧人计划" width="420" />
+  </a>
 </p>
 
 ---
@@ -46,10 +57,11 @@ Some creations are practical. Others begin with a simple question: **“What if?
 
 | A little corner | What you'll find |
 | :--- | :--- |
-| **Security & code** | Exploring systems, understanding their behavior, and learning by building. |
-| **拾奇实验室 · 寻常之外** | Experiments inspired by ordinary life: shaping shadows, revealing subtle motion, and making moments loop. |
-| **Photography & words** | Capturing fleeting scenes and thoughts before they slip away. |
-| **Knowledge space** | Notes, questions, connections, and ideas that keep growing. |
+| **[Security & code](https://shiqi.over9rowth.com/suiren/)** | Exploring systems, understanding their behavior, and learning by building. |
+| **[拾奇实验室 · 寻常之外](https://shiqi.over9rowth.com)** | Experiments inspired by ordinary life: shaping shadows, revealing subtle motion, and making moments loop. |
+| **[拾光 · Photography](https://shiguang.over9rowth.com) & [拾墨 · Words](https://shimo.over9rowth.com)** | Capturing fleeting scenes and thoughts before they slip away. |
+| **[拾知 · Knowledge space](https://shizhi.over9rowth.com)** | Notes, questions, connections, and ideas that keep growing. |
+| **[第九轨道 · Personal Universe](https://orbit.over9rowth.com)** | An interactive 3D orbital map linking my personal site cluster ([over9rowth.com](https://over9rowth.com), [blog](https://blog.over9rowth.com), [about & footprints](https://about.over9rowth.com)). |
 
 ### Four words, one direction
 
@@ -63,5 +75,5 @@ Some creations are practical. Others begin with a simple question: **“What if?
 > The ordinary world has more to offer than a first glance can reveal.
 
 <div align="center">
-  <sub>Over9rowth · A seed growing beyond the expected.</sub>
+  <sub><a href="https://over9rowth.com">Over9rowth</a> · A seed growing beyond the expected.</sub>
 </div>
